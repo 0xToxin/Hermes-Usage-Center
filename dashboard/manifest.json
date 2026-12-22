@@ -1,0 +1,13 @@
+{
+  "name": "usage-center",
+  "label": "Usage Center",
+  "description": "Local usage data for Hermes Desktop.",
+  "version": "1.0.0",
+  "icon": "Pulse",
+  "tab": {
+    "path": "/usage-center",
+    "hidden": true
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}
