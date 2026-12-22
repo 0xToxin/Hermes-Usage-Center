@@ -8,6 +8,8 @@ A plugin for the Hermes Desktop app. It reads the counters Hermes already keeps 
 
 *All screenshots use invented data.*
 
+**[Watch the 35-second video](https://github.com/0xToxin/Hermes-Usage-Center/releases/download/v1.0.0/hermes-usage-center.mp4)**
+
 ## What you get
 
 - **Status bar:** session and weekly quota for OpenAI, Anthropic and Google Antigravity. Click one for details.
